@@ -1,0 +1,6 @@
+{
+  "name": "İbrahim ZORLU Eğitim Portalı",
+  "description": "Öğrenci haftalık ödev ve devamsızlık takibi, ders planları, oyun alanı, kaynaklar, Google Takvim entegrasyonu ve söz hakkı seçicisi içeren öğretmen ve sınıf portalı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

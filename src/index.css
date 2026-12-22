@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    --portal-canvas: #F1F5F9;
+    --portal-surface: #FFFFFF;
+    --portal-subtle: #F8FAFC;
+    --portal-border: #E2E8F0;
+    --portal-ink: #0F172A;
+    --portal-muted: #475569;
+    --portal-navy: #0F2547;
+    --portal-accent: #1D4ED8;
+    --portal-accent-hover: #1E40AF;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--portal-canvas);
+    color: var(--portal-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.academic-hero-bg {
+  background-color: #0B1F3A;
+  background-image:
+    radial-gradient(circle at 80% 20%, rgba(56, 189, 248, 0.14), transparent 45%),
+    radial-gradient(circle at 18% 85%, rgba(29, 78, 216, 0.22), transparent 50%),
+    radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
+}
+
+/* Realistic waving Turkish flag motion */
+@keyframes flagRipple {
+  0%, 100% {
+    transform: perspective(600px) rotateY(0deg) skewY(0deg);
+  }
+  25% {
+    transform: perspective(600px) rotateY(5deg) skewY(1.2deg);
+  }
+  50% {
+    transform: perspective(600px) rotateY(-2deg) skewY(-0.8deg);
+  }
+  75% {
+    transform: perspective(600px) rotateY(4deg) skewY(0.9deg);
+  }
+}
+
+@keyframes flagSheen {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+@keyframes flagWaveCloth {
+  0%, 100% {
+    transform: translateX(0) scaleX(1);
+  }
+  50% {
+    transform: translateX(-3%) scaleX(1.06);
+  }
+}
+
+.turkish-flag-wrap {
+  transform-origin: left center;
+  animation: flagRipple 5.5s ease-in-out infinite;
+}
+
+.turkish-flag-sheen {
+  animation: flagSheen 4.8s ease-in-out infinite;
+}
+
+.turkish-flag-fold {
+  animation: flagWaveCloth 3.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .turkish-flag-wrap,
+  .turkish-flag-sheen,
+  .turkish-flag-fold {
+    animation: none;
+  }
+}

@@ -1,11 +1,21 @@
-<div align="center">
+# İbrahim ZORLU Eğitim Portalı
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Bu proje, öğretmen ve öğrenciler için hazırlanmış; haftalık ödev ve devamsızlık takibi, Google Takvim entegrasyonlu ödev hatırlatmaları, haftalık ders planları, sol menüde oyun alanı, sağ panelde canlı saat ve Türk edebiyatından rastgele alıntılar ile 20 öğrencilik söz hakkı seçicisini içeren modern bir sınıf portalıdır.
 
-  <h1>Built with AI Studio</h2>
+## GitHub Pages ile Yayınlama
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+`vite.config.ts` dosyasında `base: './'` ayarı ve hash tabanlı yönlendirme kullanıldığı için uygulama GitHub Pages altında beyaz ekran hatası vermeden çalışır.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1. Projeyi derleyin:
+   ```bash
+   npm install
+   npm run build
+   ```
+2. Oluşan `dist` klasörünün içindeki `index.html` ve `assets` dosyalarını GitHub deponuza yükleyebilir veya GitHub Actions ile otomatik yayınlayabilirsiniz.
 
-</div>
+## Yönetici Girişi
+
+- **Kullanıcı adı:** `burak`
+- **Şifre:** `123456`
+
+Öğrenciler giriş yapmadan tüm içerikleri görüntüleyebilir. Ekleme, düzenleme ve silme işlemleri yalnızca yönetici oturumu açıkken yapılabilir.
