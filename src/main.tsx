@@ -5,6 +5,7 @@ import './index.css';
 
 const rootEl = document.getElementById('root');
 if (rootEl) {
+  rootEl.setAttribute('data-react-mounted', 'true');
   createRoot(rootEl).render(
     <ErrorBoundary>
       <App />
